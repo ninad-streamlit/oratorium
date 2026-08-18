@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oratorium.denken-labs.com/sitemap.xml

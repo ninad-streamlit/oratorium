@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oratorium — The Platform Agent-Run Businesses Stand On | Six Levels</title>
+<meta name="description" content="Oratorium is the platform for AI-native, agent-run businesses: six levels and one governance spine. Three levels above ground — projects, doors, the agent estate — and three below — shared building blocks, infrastructure, intelligence.">
+<meta name="keywords" content="Oratorium, agent platform, agentic AI platform, AI-native business, platform architecture, agent estate, AI governance, Carolverse">
+<link rel="canonical" href="https://oratorium.denken-labs.com/">
+<meta name="author" content="DenkenLabs">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Oratorium">
+<meta property="og:title" content="Oratorium — The Platform Agent-Run Businesses Stand On">
+<meta property="og:description" content="Six levels and one governance spine. Three above ground, three below, and a spine that decides whether anything is allowed to happen.">
+<meta property="og:url" content="https://oratorium.denken-labs.com/">
+<meta property="og:image" content="https://oratorium.denken-labs.com/images/hero-six-levels.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Oratorium — The Platform Agent-Run Businesses Stand On">
+<meta name="twitter:description" content="Six levels and one governance spine. The platform for AI-native, agent-run businesses.">
+<meta name="twitter:image" content="https://oratorium.denken-labs.com/images/hero-six-levels.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://oratorium.denken-labs.com/#organization",
+      "name": "Oratorium",
+      "url": "https://oratorium.denken-labs.com/",
+      "description": "The platform that AI-native, agent-run businesses stand on.",
+      "founder": {"@type": "Person", "name": "Ninad Joshi"},
+      "parentOrganization": {"@type": "Organization", "name": "DenkenLabs", "url": "https://denken-labs.com/"},
+      "address": {"@type": "PostalAddress", "addressLocality": "Frankfurt", "addressRegion": "Hesse", "addressCountry": "DE"},
+      "email": "ninad@denken-labs.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://oratorium.denken-labs.com/#website",
+      "url": "https://oratorium.denken-labs.com/",
+      "name": "Oratorium",
+      "publisher": {"@id": "https://oratorium.denken-labs.com/#organization"}
+    }
+  ]
+}
+</script>
+
+<style>
+  :root{
+    --ink:#0b1220; --ink-2:#111a2b; --paper:#f7f4ee; --paper-2:#efe9dd;
+    --gold:#c8952f; --gold-soft:#e2b862; --sky:#3f7fb5; --line:rgba(11,18,32,.12);
+    --muted:#5a6577; --up:#8a6a1f; --down:#2f6b93;
+    --wrap:1120px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    line-height:1.62; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:var(--wrap); margin:0 auto; padding:0 24px}
+  a{color:var(--sky); text-underline-offset:3px}
+  a:hover{color:var(--gold)}
+
+  /* ── masthead ── */
+  header.top{
+    position:sticky; top:0; z-index:50; background:rgba(247,244,238,.92);
+    backdrop-filter:blur(10px); border-bottom:1px solid var(--line);
+  }
+  .top .wrap{display:flex; align-items:center; justify-content:space-between; height:60px; gap:16px}
+  .brand{font-size:15px; letter-spacing:.34em; text-transform:uppercase; font-weight:600; color:var(--ink); text-decoration:none}
+  .top nav{display:flex; gap:20px; font-size:13.5px; letter-spacing:.04em}
+  .top nav a{color:var(--muted); text-decoration:none; white-space:nowrap}
+  .top nav a:hover{color:var(--gold)}
+  @media(max-width:760px){ .top nav{display:none} }
+
+  /* ── hero ── */
+  .hero{padding:56px 0 8px; text-align:center}
+  .hero .eyebrow{font-size:12.5px; letter-spacing:.36em; text-transform:uppercase; color:var(--gold); margin:0 0 14px}
+  .hero h1{font-size:clamp(34px,5.4vw,60px); line-height:1.06; margin:0 0 18px; font-weight:600}
+  .hero .lede{max-width:660px; margin:0 auto; font-size:clamp(16.5px,2vw,19px); color:var(--muted)}
+  .heroimg{margin:34px auto 0; max-width:100%; border-radius:14px; overflow:hidden;
+           box-shadow:0 24px 60px rgba(11,18,32,.22); border:1px solid var(--line)}
+  .heroimg img{display:block; width:100%; height:auto}
+  .caption{font-size:13px; color:var(--muted); margin:12px auto 0; max-width:720px; font-style:italic}
+
+  /* ── the test ── */
+  .test{margin:64px auto; max-width:760px; padding:30px 34px; background:#fff;
+        border:1px solid var(--line); border-left:4px solid var(--gold); border-radius:10px}
+  .test h2{margin:0 0 10px; font-size:22px; font-weight:600}
+  .test p{margin:0 0 12px; color:var(--muted)}
+  .test p:last-child{margin:0}
+
+  /* ── band headings ── */
+  .band{display:flex; align-items:center; gap:16px; margin:70px 0 8px}
+  .band span{font-size:12.5px; letter-spacing:.3em; text-transform:uppercase; white-space:nowrap}
+  .band.up span{color:var(--up)}
+  .band.down span{color:var(--down)}
+  .band i{flex:1; height:1px; background:var(--line)}
+  .band.ground{margin:76px 0 8px}
+  .band.ground span{color:var(--gold); font-weight:700}
+  .band.ground i{background:linear-gradient(90deg,transparent,var(--gold),transparent); height:2px}
+
+  /* ── level cards ── */
+  .level{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:38px;
+         align-items:center; padding:38px 0; border-bottom:1px solid var(--line)}
+  .level:nth-child(even) .art{order:2}
+  .art{border-radius:12px; overflow:hidden; border:1px solid var(--line);
+       box-shadow:0 14px 34px rgba(11,18,32,.14)}
+  .art img{display:block; width:100%; height:auto; aspect-ratio:1/1; object-fit:cover}
+  .num{display:inline-flex; align-items:center; justify-content:center; min-width:42px; height:42px;
+       padding:0 12px; border-radius:999px; font-weight:700; font-size:17px; margin-bottom:14px}
+  .up .num{background:rgba(200,149,47,.14); color:var(--up); border:1px solid rgba(200,149,47,.4)}
+  .down .num{background:rgba(63,127,181,.12); color:var(--down); border:1px solid rgba(63,127,181,.36)}
+  .level h3{margin:0 0 6px; font-size:clamp(23px,3vw,30px); font-weight:600; line-height:1.15}
+  .level .role{margin:0 0 16px; font-size:13px; letter-spacing:.16em; text-transform:uppercase; color:var(--muted)}
+  .level p{margin:0 0 14px; color:#2c3646}
+  .keyline{margin:18px 0 0; padding:14px 16px; background:var(--paper-2); border-radius:9px;
+           font-size:15px; color:var(--ink-2)}
+  .keyline b{color:var(--up)}
+  .down .keyline b{color:var(--down)}
+  .more{margin:16px 0 0; font-size:14.5px}
+  .more a{margin-right:16px; white-space:nowrap}
+  @media(max-width:820px){
+    .level{grid-template-columns:1fr; gap:22px; padding:30px 0}
+    .level:nth-child(even) .art{order:0}
+  }
+
+  /* ── spine ── */
+  .spine{margin:74px 0 0; padding:44px; border-radius:14px; color:#f4f1ea;
+         background:linear-gradient(150deg,#0b1220,#16243a);
+         box-shadow:0 22px 60px rgba(11,18,32,.3)}
+  .spine .eyebrow{font-size:12.5px; letter-spacing:.34em; text-transform:uppercase; color:var(--gold-soft); margin:0 0 12px}
+  .spine h2{margin:0 0 14px; font-size:clamp(26px,3.6vw,34px); font-weight:600}
+  .spine p{margin:0 0 14px; color:rgba(244,241,234,.82); max-width:760px}
+  .spine ul{margin:18px 0 0; padding:0; list-style:none; display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:12px}
+  .spine li{padding:13px 15px; border-radius:9px; background:rgba(255,255,255,.06);
+            border:1px solid rgba(255,255,255,.1); font-size:15px}
+  .spine li b{display:block; color:var(--gold-soft); font-size:13px; letter-spacing:.1em;
+              text-transform:uppercase; margin-bottom:4px}
+  .spine .closer{margin:26px 0 0; font-size:18px; color:#fff}
+
+  /* ── footer ── */
+  footer{margin:78px 0 0; border-top:1px solid var(--line); padding:30px 0 60px;
+         font-size:14px; color:var(--muted)}
+  footer .row{display:flex; flex-wrap:wrap; gap:18px; justify-content:space-between; align-items:center}
+  footer a{margin-right:16px}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">Oratorium</a>
+    <nav>
+      <a href="#above">Above ground</a>
+      <a href="#below">Below ground</a>
+      <a href="#spine">The spine</a>
+      <a href="https://carolopedia.denken-labs.com/wiki/oratorium">Carolopedia</a>
+      <a href="https://blog.denken-labs.com/the-six-floors-of-oratorium">The story</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <p class="eyebrow">The six levels</p>
+    <h1>The platform that agent-run<br>businesses stand on</h1>
+    <p class="lede">
+      Oratorium is not a business. It is the ground a business is built on — six levels and one
+      governance spine. <a href="https://carolopedia.denken-labs.com/wiki/oratorium">Carolverse</a>
+      is the first business standing on it, and it is meant to carry others.
+    </p>
+    <div class="heroimg">
+      <img src="images/hero-six-levels.jpg" width="1672" height="941"
+           alt="Cutaway of Oratorium: three levels above ground and three below, with a single golden governance spine running through all six.">
+    </div>
+    <p class="caption">
+      Three levels stand above ground and three are dug beneath it. One spine of light runs through
+      every one of them.
+    </p>
+  </section>
+
+  <section class="test">
+    <h2>The test that produced this</h2>
+    <p>
+      A platform that cannot describe itself without naming its first customer is not a platform yet.
+      The first draft of the ground level was named after Carolverse. Delete that word and nothing was
+      left behind — so the level was renamed.
+    </p>
+    <p>
+      Every level below survives that test. Take the first business away and the ground it stood on is
+      still there, ready for the next one.
+    </p>
+  </section>
+
+  <div class="band up" id="above"><span>Above ground</span><i></i></div>
+
+  <section class="level up">
+    <div class="art">
+      <img src="images/level-3-projects.jpg" loading="lazy"
+           alt="Sunlit rooftop terrace divided into separate hedged plots, each with its own small brass ledger stand.">
+    </div>
+    <div>
+      <div class="num">Level 3</div>
+      <h3>The projects</h3>
+      <p class="role">Who is being served</p>
+      <p>
+        The top level is about people and permission, not software. Clients hold accounts, accounts
+        hold projects, and every person belongs to a project. What a project may use is decided by
+        its subscriptions — so access is never a favour granted by whoever is asked, it is a fact
+        already written down.
+      </p>
+      <p>
+        This is also where the money starts. A subscription belongs to a project, never to a person,
+        which is why someone leaving never takes a capability with them.
+      </p>
+      <div class="keyline"><b>Worth knowing —</b> this level is about permission and money. Not one
+        line of it is about how anything is built.</div>
+      <p class="more">
+        <a href="https://carolopedia.denken-labs.com/wiki/oratorium">Oratorium in Carolopedia</a>
+        <a href="https://carolopedia.denken-labs.com/wiki/services">Services</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="level up">
+    <div class="art">
+      <img src="images/level-2-doors.jpg" loading="lazy"
+           alt="Bright colonnade lined with open doorways of different shapes, warm light falling through each.">
+    </div>
+    <div>
+      <div class="num">Level 2</div>
+      <h3>The doors and interfaces</h3>
+      <p class="role">How anyone arrives</p>
+      <p>
+        Every way a person or an agent reaches the platform lives here: web apps, chat windows,
+        WhatsApp, public pages. They are doors, and a door has one job — to let someone in and
+        hand them to the level below.
+      </p>
+      <p>
+        One door serves many projects at once, which is exactly why a door must never decide who
+        may enter. It asks; the level above and the spine answer.
+      </p>
+      <div class="keyline"><b>Worth knowing —</b> a door never decides who enters. A door that
+        judged for itself would give a different answer per entrance.</div>
+      <p class="more">
+        <a href="https://carolopedia.denken-labs.com/wiki/apps">Apps</a>
+        <a href="https://carolopedia.denken-labs.com/wiki/agents">Agents</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="level up">
+    <div class="art">
+      <img src="images/level-1-agent-estate.jpg" loading="lazy"
+           alt="Bright workshop hall at street level with rows of workbenches, brass gears on the wall, a ledger tag and coin dish in the foreground.">
+    </div>
+    <div>
+      <div class="num">Level 1</div>
+      <h3>The agent estate</h3>
+      <p class="role">Where the work actually happens</p>
+      <p>
+        Ground level. Services and tracks, and beneath them the agents, apps, helpers and tasks that
+        do the work. Every service is one job with one responsible agent, so there is never a piece
+        of work without a name attached to it.
+      </p>
+      <p>
+        A track carries the subscription and a task carries the budget. That pairing is what makes
+        the estate accountable: work is always paid for by something named, and nothing runs on an
+        allowance nobody declared.
+      </p>
+      <div class="keyline"><b>Worth knowing —</b> Carolverse is one instance of this level, not the
+        definition of it. A second business gets an estate of its own.</div>
+      <p class="more">
+        <a href="https://carolopedia.denken-labs.com/wiki/agents">Agents</a>
+        <a href="https://carolopedia.denken-labs.com/wiki/services">Services</a>
+        <a href="https://carolopedia.denken-labs.com/wiki/droids">Droids</a>
+      </p>
+    </div>
+  </section>
+
+  <div class="band ground"><i></i><span>Ground</span><i></i></div>
+  <div class="band down" id="below"><span>Below ground</span><i></i></div>
+
+  <section class="level down">
+    <div class="art">
+      <img src="images/level-minus-1-building-blocks.jpg" loading="lazy"
+           alt="Warm underground vault lined with shelves of identical golden building blocks, daylight falling from a shaft above.">
+    </div>
+    <div>
+      <div class="num">Level −1</div>
+      <h3>The shared building blocks</h3>
+      <p class="role">Capabilities the estate calls instead of rebuilding</p>
+      <p>
+        Memory, media, scheduling and waking, notifications, search. These are not features of any
+        one business — they are the things every business on the platform turns out to need, built
+        once and called from above.
+      </p>
+      <p>
+        The rule for what belongs here is simple: if two businesses both need it, it is not theirs,
+        it is the platform's. Capability that gets duplicated up at estate level is pulled down here
+        and rebuilt properly.
+      </p>
+      <div class="keyline"><b>Worth knowing —</b> needed by two businesses? Then it belongs here,
+        not at ground level.</div>
+      <p class="more">
+        <a href="https://carolopedia.denken-labs.com/wiki/services">Services</a>
+        <a href="https://carolopedia.denken-labs.com/wiki/architecture">Architecture</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="level down">
+    <div class="art">
+      <img src="images/level-minus-2-infrastructure.jpg" loading="lazy"
+           alt="Clean deep basement hall of copper pipes and stone foundation arches, lit by lamps and a shaft of daylight from a grate above.">
+    </div>
+    <div>
+      <div class="num">Level −2</div>
+      <h3>The infrastructure</h3>
+      <p class="role">What it all physically stands on</p>
+      <p>
+        Machines, data stores, networks, and the connections out to services the platform does not
+        own. Plain, rented, and deliberately unremarkable — the ground under a platform should be
+        boring.
+      </p>
+      <p>
+        This is the only level that is bought rather than designed. Everything above it is written so
+        that it can be swapped underneath them without anyone noticing.
+      </p>
+      <div class="keyline"><b>Worth knowing —</b> the only level that is bought, not designed. So it
+        must be replaceable without a rewrite above.</div>
+      <p class="more">
+        <a href="https://carolopedia.denken-labs.com/wiki/architecture">Architecture</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="level down">
+    <div class="art">
+      <img src="images/level-minus-3-intelligence.jpg" loading="lazy"
+           alt="A single glowing golden crystal in a pool of light at the stone foundation of a building, rays rising upward.">
+    </div>
+    <div>
+      <div class="num">Level −3</div>
+      <h3>The intelligence</h3>
+      <p class="role">The models, and the adapters that reach them</p>
+      <p>
+        The foundation. Models from several suppliers, reached through one common adapter so that
+        nothing above ever names a vendor. Strong lanes take the hard reasoning, cheaper lanes take
+        routine work, and separate lanes make pictures and speech.
+      </p>
+      <p>
+        Intelligence sits at the very bottom on purpose. It is a supply the platform buys and meters,
+        never a feature it owns — which is why a supplier going quiet is an ordinary event rather
+        than an outage.
+      </p>
+      <div class="keyline"><b>Worth knowing —</b> a track can change which model it runs on, and
+        nothing above it notices.</div>
+      <p class="more">
+        <a href="https://carolopedia.denken-labs.com/wiki/architecture">Architecture</a>
+        <a href="https://carolopedia.denken-labs.com/wiki/oratorium">Oratorium</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="spine" id="spine">
+    <p class="eyebrow">Not a seventh level</p>
+    <h2>The governance spine</h2>
+    <p>
+      Governance does not sit on a level of its own. It runs vertically through all six, and nothing
+      on any level acts without passing it. A drawing that puts governance on its own floor is lying
+      about how the place works.
+    </p>
+    <ul>
+      <li><b>Policies</b>The written law every agent is bound by, cited by number rather than quoted.</li>
+      <li><b>Access</b>Who may see what — asked at every door, and failing closed when unsure.</li>
+      <li><b>Money gate</b>Asked before any spend, and able to refuse for reasons that have nothing to do with money.</li>
+      <li><b>Audit trail</b>Every privileged action recorded with the name of whoever asked for it.</li>
+      <li><b>Records</b>One home for every fact, so a question asked twice cannot drift into two answers.</li>
+    </ul>
+    <p class="closer">Levels say where a thing lives. The spine says whether it may happen.</p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap row">
+    <div>
+      <a href="https://carolopedia.denken-labs.com/wiki/oratorium">Carolopedia</a>
+      <a href="https://blog.denken-labs.com/the-six-floors-of-oratorium">Orion's Logbook</a>
+      <a href="https://carolverse-os.denken-labs.com/">Carolverse OS</a>
+    </div>
+    <div>Oratorium — DenkenLabs, Frankfurt</div>
+  </div>
+</footer>
+
+</body>
+</html>
