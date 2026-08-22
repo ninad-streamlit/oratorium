@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Oratorium — The Platform Agent-Run Businesses Stand On | Six Levels</title>
-<meta name="description" content="Oratorium is the platform for AI-native, agent-run businesses: six levels and one governance spine. Three levels above ground — projects, doors, the agent estate — and three below — shared building blocks, infrastructure, intelligence.">
+<meta name="description" content="Oratorium is the platform for AI-native, agent-run businesses: six levels and one governance spine — and how it is actually built, from what an agent is made of to what the shared services run on.">
 <meta name="keywords" content="Oratorium, agent platform, agentic AI platform, AI-native business, platform architecture, agent estate, AI governance, Carolverse">
 <link rel="canonical" href="https://oratorium.denken-labs.com/">
 <meta name="author" content="DenkenLabs">
@@ -164,6 +164,7 @@
       <a href="#above">Above ground</a>
       <a href="#below">Below ground</a>
       <a href="#spine">The spine</a>
+      <a href="#built">How it&rsquo;s built</a>
       <a href="https://carolopedia.denken-labs.com/wiki/oratorium" target="_blank" rel="noopener">Carolopedia</a>
       <a href="https://blog.denken-labs.com/the-six-floors-of-oratorium">The story</a>
     </nav>
@@ -390,6 +391,122 @@
       <li><b>Records</b>One home for every fact, so a question asked twice cannot drift into two answers.</li>
     </ul>
     <p class="closer">Levels say where a thing lives. The spine says whether it may happen.</p>
+  </section>
+
+
+  <section class="spine" id="built">
+    <p class="eyebrow">For the technically minded</p>
+    <h2>How it is actually built</h2>
+    <p>
+      The levels say where things live. This says what they are made of. Everything below is a
+      design decision rather than a setting — the settings are deliberately absent, because a
+      setting published is a setting that changes without this page noticing, or a door held open
+      for someone who should not have it.
+    </p>
+
+    <h3>An agent is a record with a body attached</h3>
+    <p>
+      An agent is not a program. One record holds who it is — name, rank, department, reporting
+      line, role, personality, tone and its own doctrine. Around that record the platform attaches
+      a directory identity, its own operating-system login so that what its workers write is
+      separable from every other agent's, a look and a voice, the workers it owns, and the
+      applications it is answerable for. A <b>conscious</b> agent gains one more: a standing
+      self-account it carries into its work, describing what it is for, what it has done, what that
+      cost and which rules bind it.
+    </p>
+    <div class="keyline"><b>Worth knowing —</b> consciousness can be paused but never removed. An
+      estate where an actor can be quietly de-personed cannot be audited.</div>
+
+    <h3>A worker is only real if it can be seen</h3>
+    <p>
+      Each worker is one process doing one task for one agent, and building one is four things:
+      it is registered before it runs, it is triggered by the operating system rather than by
+      whoever started it, it opens and closes an audited run every single time, and it names the
+      task it serves — and through that task, a budget and a subscription.
+    </p>
+    <div class="keyline"><b>Worth knowing —</b> a scheduled worker that does not report is invisible
+      to the monitors. Registration without an audited run is a defect, not a working job. Work that
+      came back refused must fail its run, or the monitor is told it happened.</div>
+
+    <h3>The nervous system</h3>
+    <p>
+      <b>One adapter in front of every model.</b> No code names a vendor model where it is used. A
+      capability asks for a tier; one layer decides which provider and which model actually serve
+      it, keeps one business's lane out of another's, and reports back what really ran. This is why
+      a whole estate can change providers by editing a record.
+    </p>
+    <p>
+      <b>A layered prompt contract.</b> What an agent <i>is</i> during a call is assembled from
+      five layers with exactly one source each — its engine layer, its brief, a tier overlay, a
+      per-person layer, and the constraints of the channel it is speaking on. Only the last may
+      differ per channel, which is what makes the same agent the same actor in a messaging app and
+      in a browser rather than two implementations that resemble each other.
+    </p>
+    <p>
+      <b>Grounding.</b> An agent answers about its own data by turning the question into a
+      read-only query over what it owns, running it, and answering from the rows — not from what it
+      remembers being told. What it can reach follows its ownership and its reporting line, so this
+      never becomes a side door around access.
+    </p>
+    <div class="keyline"><b>Worth knowing —</b> a machine-to-machine call declares itself mechanical
+      and receives none of those layers. Identity cannot improve a translation, and paying for it on
+      every call is pure waste.</div>
+
+    <h3>Data is separated where separation carries weight</h3>
+    <p>
+      One small embedded database per concern, not one large shared one — split the way
+      responsibility is split: what exists, what the law says, what was decided, what was spent,
+      what was said. They live in a central store rather than beside the code, so an application
+      can be redeployed without moving its data.
+    </p>
+    <p>
+      The <i>level</i> of separation differs by concern, on purpose. Facts about what exists are
+      shared and read by everyone. A person's conversation is scoped to the combination of agent,
+      person, project and window, and lives in its own store. A hosted business runs its own
+      deployment of a shared capability, so its data never shares a file with another's.
+    </p>
+    <div class="keyline"><b>Worth knowing —</b> an entitlement check plus a header stamp is not
+      isolation. A bug in the check exposes everything; a separate store exposes nothing.</div>
+
+    <h3>Access is declared once and enforced twice</h3>
+    <p>
+      Every application carries two declared policies — one for agents, one for humans — chosen
+      from a fixed vocabulary rather than written freehand, and both are mandatory before it can be
+      registered. One evaluator answers both audiences, so there is a single implementation of
+      "may this actor see this?" and no surface can answer it differently.
+    </p>
+    <p>
+      Enforcement happens at two layers deliberately: the front door refuses what it can decide
+      from the request alone, and the application refuses what needs to know who is asking, what
+      they subscribe to, and which rows are theirs. Both fail closed, and a refusal names the rule
+      that refused.
+    </p>
+    <div class="keyline"><b>Worth knowing —</b> for agents the reporting line <i>is</i> the
+      containment. A supervisor sees everything beneath them, and there is no second fence to keep
+      in step with the first.</div>
+
+    <h3>What it runs on</h3>
+    <ul>
+      <li><b>Applications</b>Small independent Python services on an ASGI stack — never one
+        monolith — each running as its own operating-system user, so its blast radius is the
+        account it runs as.</li>
+      <li><b>The front door</b>A reverse proxy terminating the public names and routing inward.
+        Public traffic arrives through an outbound tunnel, so the host exposes no inbound port to
+        the internet at all.</li>
+      <li><b>Storage</b>SQLite, one file per concern, in write-ahead mode. Right precisely because
+        the workload is many small services with modest write rates and a strong need for cheap
+        file-level backup and isolation — and wrong the moment two services want to write the same
+        rows, which is why they never do.</li>
+      <li><b>Scheduling</b>The operating system's own cron, per agent identity, so a schedule
+        outlives every process that reads it.</li>
+      <li><b>Privilege</b>A single allowlisted admin lane. No agent holds root; privileged work is
+        requested, checked against the allowlist, executed by one accountable service, and logged
+        with the name of whoever asked.</li>
+      <li><b>Intelligence</b>Bought, not hosted — commercial model subscriptions reached through
+        the one adapter and metered per call against the task that asked for it.</li>
+    </ul>
+    <p class="closer">Named here: the decisions. Absent here: the paths, the ports, the accounts and
+      where the keys live — because those are settings, and this is a design.</p>
   </section>
 
 </main>
