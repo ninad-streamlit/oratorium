@@ -72,7 +72,8 @@
     backdrop-filter:blur(10px); border-bottom:1px solid var(--line);
   }
   .top .wrap{display:flex; align-items:center; justify-content:space-between; height:60px; gap:16px}
-  .brand{font-size:15px; letter-spacing:.34em; text-transform:uppercase; font-weight:600; color:var(--ink); text-decoration:none}
+  .brand{font-size:15px; letter-spacing:.34em; text-transform:uppercase; font-weight:600; color:var(--ink); text-decoration:none; display:inline-flex; align-items:center; gap:10px}
+  .brand img{width:32px; height:32px; border-radius:50%; object-fit:cover; box-shadow:0 0 0 1px var(--line)}
   .top nav{display:flex; gap:20px; font-size:13.5px; letter-spacing:.04em}
   .top nav a{color:var(--muted); text-decoration:none; white-space:nowrap}
   .top nav a:hover{color:var(--gold)}
@@ -159,7 +160,7 @@
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="/">Oratorium</a>
+    <a class="brand" href="/"><img src="images/oratorium-tree.jpg" alt="" width="32" height="32">Oratorium</a>
     <nav>
       <a href="#above">Above ground</a>
       <a href="#below">Below ground</a>
